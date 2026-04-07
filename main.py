@@ -28,4 +28,8 @@ def hello():
     <a href = "/facts">factlink</a>
     """
 
+@app.route("/secret")
+def secret():
+    return "<h1>внимание анегдот, спасибо за внимание</h1>"
+
 app.run(debug=True)
